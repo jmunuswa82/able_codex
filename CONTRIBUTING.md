@@ -1,25 +1,11 @@
 # Contributing to ABLE Codex
 
-ABLE Codex is in its foundational stage. Feedback, use cases and proposals for reliable AI-assisted engineering are welcome.
+Feedback, use cases and substantive contributions are welcome.
 
-## Propose a change
+1. Open an issue describing the problem, expected outcome, risks and acceptance criteria.
+2. Read [AGENTS.md](AGENTS.md) and [SECURITY.md](SECURITY.md).
+3. Keep changes focused; include appropriate tests and update documentation.
+4. Run `python -m unittest discover -s tests -v` and `python -m able_codex verify --allow-exec` against your reviewed configuration.
+5. In a pull request, explain the change, test evidence, known limitations and untested scenarios.
 
-1. Open a GitHub issue describing the problem, affected workflow and expected outcome.
-2. Identify acceptance criteria, risks and any relevant alternatives.
-3. Keep proposals focused on a small, independently verifiable improvement.
-
-## Engineering expectations
-
-Follow [AGENTS.md](AGENTS.md). Prefer working functionality over placeholder implementations. Preserve accurate documentation and include appropriate automated tests when code is introduced.
-
-For implementation changes, provide:
-- A short description of the problem and the proposed solution.
-- Reproducible run and test instructions.
-- Results for applicable validation checks, clearly distinguishing passed, failed and untested checks.
-- Relevant limitations, risks or follow-up work.
-
-Do not commit credentials, private source code, personal data, confidential employer information or copyrighted materials without authorization.
-
-## Current scope and licensing
-
-The repository is pre-release and has no selected software license yet. For now, use GitHub issues for feedback and discussion; code contributions should wait until licensing and contribution terms are established.
+Do not submit credentials, confidential employer material, third-party code lacking appropriate permissions, trivial automated activity or misleading metrics. Contributions are subject to the [Apache-2.0 license](LICENSE). Submitting a contribution is voluntary; only submit material you have the right to contribute.

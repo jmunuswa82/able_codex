@@ -1,0 +1,11 @@
+[[checks]]
+name = "unit"
+command = ["{python}", "-m", "unittest", "discover", "-s", "tests", "-v"]
+timeout = 120
+required = true
+
+[[checks]]
+name = "syntax"
+command = ["{python}", "-m", "compileall", "-q", "able_codex", "tests"]
+timeout = 60
+required = true

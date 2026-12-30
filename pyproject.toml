@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "able-codex"
+version = "0.1.0"
+description = "Evidence-driven AI-assisted engineering and quality gates"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{name = "Jayakumar M"}]
+dependencies = []
+
+[project.scripts]
+able = "able_codex.cli:main"
+
+[project.urls]
+Repository = "https://github.com/jmunuswa82/able_codex"
+
+[tool.setuptools.packages.find]
+include = ["able_codex*"]

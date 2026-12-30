@@ -1,0 +1,6 @@
+# Example: modify these commands for your trusted workspace.
+[[checks]]
+name = "unit-tests"
+command = ["{python}", "-m", "unittest", "discover", "-s", "tests", "-v"]
+required = true
+timeout = 120

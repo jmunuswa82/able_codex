@@ -1,0 +1,5 @@
+include AGENTS.md CONTRIBUTING.md SECURITY.md able.toml
+recursive-include docs *.md
+recursive-include examples *.toml
+recursive-include skills *.md
+recursive-include tests *.py
