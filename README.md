@@ -71,6 +71,8 @@ GitHub Actions is configured to test Linux, macOS and Windows on Python 3.11–3
 
 The goal is to make structured AI-assisted development, quality engineering and reusable verification practices accessible to developers. Reliable test evidence, safe permissions and honest status reporting take priority over automated change volume. No verified download, dependent repository, external contributor or production adoption metrics are claimed.
 
+See [open-source stewardship and Claude for Open Source](docs/OPEN_SOURCE_STEWARDSHIP.md) for official program links, responsible contribution guidelines and eligibility context. See [validation evidence](docs/VALIDATION.md) for implementation checks. ABLE Codex does not claim program approval or eligibility.
+
 ## Maintainer and license
 
 Jayakumar M — quality engineering and software architecture professional with 17+ years of experience across Android/AOSP, embedded systems, IoT, GNSS, test automation and AI quality evaluation.
